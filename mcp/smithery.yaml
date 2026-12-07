@@ -1,0 +1,21 @@
+name: openapihub
+displayName: OpenAPI Hub
+description: Read-only remote MCP server for unified crypto markets, perpetual funding rates, DEX/CEX spreads, DeFi protocols (Aave, Morpho, Pendle, Uniswap, PancakeSwap, Aerodrome, CoW Swap, Orca, GoPlus), prediction markets (Polymarket, Kalshi), multi-chain explorer, and on-chain RPC.
+homepage: https://openapihub.dev
+docs: https://openapihub.dev/docs#agent-mcp
+transport:
+  type: streamable-http
+  url: https://openapihub.dev/mcp
+  headers:
+    X-Hub-Key:
+      description: Free API key from https://openapihub.dev/get-key (optional for discovery and low-rate sandbox)
+      required: false
+      secret: true
+tags:
+  - crypto
+  - defi
+  - market-data
+  - prediction-markets
+  - blockchain-rpc
+  - explorer
+  - read-only

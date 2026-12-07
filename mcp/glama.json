@@ -1,0 +1,22 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "OpenAPI Hub",
+  "homepage": "https://openapihub.dev",
+  "documentation": "https://openapihub.dev/docs#agent-mcp",
+  "description": "Unified read-only crypto market data, perpetual funding, cross-venue spreads, DeFi protocols, prediction markets, multi-chain explorer, and on-chain JSON-RPC via remote Streamable HTTP MCP.",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://openapihub.dev/mcp"
+  },
+  "authentication": {
+    "type": "api-key-header",
+    "header": "X-Hub-Key",
+    "optionalForDiscovery": true,
+    "signupUrl": "https://openapihub.dev/get-key"
+  },
+  "categories": [
+    "Finance & Crypto",
+    "Developer Tools",
+    "Data & Analytics"
+  ]
+}
