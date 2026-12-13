@@ -13,7 +13,8 @@ Use this skill when a user or coding agent needs live or historical crypto marke
 
 - **Keyless Low-Rate Sandbox:** Discovery routes, remote MCP (`https://openapihub.dev/mcp`), and core read-only market/DeFi endpoints work immediately without an API key (rate-limited per IP, returns `X-Hub-Tier: sandbox`).
 - **Free Higher-Limit API Key:** Grab a free read-only key at [https://openapihub.dev/get-key](https://openapihub.dev/get-key) (GitHub sign-in / Ethereum SIWE / Telegram [@openapihubot](https://t.me/openapihubot)).
-- Always load the key from `$API_HUB_KEY` and send it in the `X-Hub-Key` header.
+- For authenticated calls, send the key from `$API_HUB_KEY` in the `X-Hub-Key` header. Omit the header for supported keyless sandbox calls.
+- **Plans & Quotas (effective Dec 15, 2026):** Free key includes 50,000 req/day and 15 req/s; paid tiers are Pro ($39/mo), Team ($149/mo), and Custom ($300-$1,000/mo). Check current usage via `GET /me/stats` and full plan details at [https://openapihub.dev/pricing](https://openapihub.dev/pricing).
 - **Never** hardcode, print, log, echo, commit, or place `$API_HUB_KEY` in URLs, query parameters, prompts, or reports.
 
 ```bash

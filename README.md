@@ -25,11 +25,18 @@ curl -sS "https://openapihub.dev/unified/markets/venues"
 
 When you need full rate limits, get a free read-only API key at [https://openapihub.dev/get-key](https://openapihub.dev/get-key) (GitHub sign-in, wallet signature, or [@openapihubot](https://t.me/openapihubot)).
 
-Always load `API_HUB_KEY` from your environment or secret store and pass it in the `X-Hub-Key` request header. Never hardcode the key in source files, URLs, prompts, logs, or committed config files.
+For authenticated calls, load `API_HUB_KEY` from your environment or secret store and pass it in the `X-Hub-Key` request header. Omit the header for supported keyless sandbox calls. Never hardcode the key in source files, URLs, prompts, logs, or committed config files.
 
 ```bash
 export API_HUB_KEY="your-key-from-openapihub"
 ```
+
+## Plans & Quotas (effective Dec 15, 2026)
+
+- **Keyless Sandbox** — no signup; try supported read-only REST and remote MCP routes immediately
+- **Free Key** — 50,000 req/day, 15 req/s via GitHub, Ethereum SIWE, or Telegram at [https://openapihub.dev/get-key](https://openapihub.dev/get-key)
+- **Pro** — $39/mo · **Team** — $149/mo · **Custom** — $300–$1,000/mo
+- Check live usage and quota status via `GET /me/stats`; full plan details at [https://openapihub.dev/pricing](https://openapihub.dev/pricing)
 
 ## Examples Included
 

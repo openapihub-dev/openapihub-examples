@@ -5,8 +5,9 @@
   "branch": "main",
   "excludeFiles": ["LICENSE"],
   "rules": [
-    "Always load API_HUB_KEY from environment variables or a secret store and send it via the X-Hub-Key header; never hardcode or log API keys.",
+    "Try supported read-only REST and remote MCP calls in the keyless sandbox without X-Hub-Key first. For higher limits, load API_HUB_KEY from environment variables or a secret store and send it via X-Hub-Key; never hardcode or log API keys.",
     "Call GET https://openapihub.dev/discover?q=<task> or the discover_endpoints MCP tool before scanning full OpenAPI specs.",
-    "OpenAPI Hub is strictly read-only: do not attempt transaction signing, order submission, or write JSON-RPC calls."
+    "OpenAPI Hub is strictly read-only: do not attempt transaction signing, order submission, or write JSON-RPC calls.",
+    "Plans and quotas effective Dec 15, 2026: Free key provides 50,000 req/day and 15 req/s; Pro ($39/mo), Team ($149/mo), and Custom ($300-$1,000/mo) are detailed at https://openapihub.dev/pricing; check usage via GET /me/stats and honor Retry-After on HTTP 429."
   ]
 }
